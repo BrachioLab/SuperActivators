@@ -7,6 +7,7 @@ from itertools import product
 from utils.unsupervised_utils import compute_concept_thresholds_over_percentiles_all_pairs
 from utils.quant_concept_evals_utils import compute_concept_thresholds_over_percentiles
 from utils.filter_datasets_utils import filter_concept_dict
+from utils.memory_management_utils import ChunkedActivationLoader
 from utils.default_percentthrumodels import ALL_PERCENTTHRUMODELS, get_model_default_percentthrumodels
 
 
